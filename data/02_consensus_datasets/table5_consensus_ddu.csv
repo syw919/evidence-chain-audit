@@ -1,0 +1,13 @@
+﻿ID,Case,Decision unit,V1,V3,V4,V5,V6,Conf.
+D01,The Ode of Qianqiu,Overall stylized shielding,1.1,M1+M6,⑥/Coverage,I3,R3,Mod.
+D02,The Ode of Qianqiu,Calligraphic subtitle-card anchoring,1.4*,M5,⑥/Coverage+Corr.,I3,—,Low
+D03,The Ode of Qianqiu,Material reuse (shots 10/34/36),1.3*,M2,③/Corr.+Coverage,I3,—,Low
+D04,Sanxingdui,Digital assetization for spatial consistency,1.3,M2+M1,"③/Coverage+Corr., ⑥/Corr.",I2,—,Mod.
+D06,Sanxingdui,Worldview subtitle anchoring (shot 2),1.4*,M5,⑥/Coverage,I3,—,Low
+D08,Air Head,Light post-production repair,1.4,M3,"②/Coverage+Corr., ④/Corr.",I2,R1,M-H
+D09,Air Head,Material selection 300:1,1.3,M2,③④/Corr.,I2,—,M-H
+D10,Air Head,Symbolic anchoring (Scene 13 shots + credit card),1.1,M1+M5,⑥/Coverage+Corr.,I3,—,Mod.
+D11,Dream Mirror,Manufactured intervention discontinuity (10 glitch effects),1.4,M3,①/Corr.,I2,R4,High
+D12,Dream Mirror,Deep-compositing overall workflow (three-layer structure),1.5,M4+M3,③/Coverage,I2,—,High
+D13,Dream Mirror,Core-frame reuse system (merged from D13/D14),1.3,M2+M1,③/Coverage+Corr.,I2,—,High
+D15,Dream Mirror,Holographic-notice symbolic anchoring (23 shots),1.5*,M5,⑥/Coverage+Corr.,I3,—,Mod.
