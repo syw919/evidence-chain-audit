@@ -219,7 +219,11 @@ The confirmable configuration is the inter-layer distribution: discontinuities i
 
 *Note.* *D02/D03 are low-confidence attributions.
 
-**Figure 1** (English-annotated version: `图1_四案例构型总览_EN.png`) provides the configurational overview of control points × means × benefited evidence.
+**Figure 1** provides the configurational overview of control points × means × benefited evidence.
+
+![Figure 1. Configuration overview of the four cases' control points, means, and benefited evidence (English-annotated version of the Chinese original, 图1_四案例构型总览_EN.png).](图1_四案例构型总览_EN.png)
+
+*Figure 1. Configuration overview of the four cases' control points, means, and benefited evidence.* *D02/D03 are low-confidence attributions (same convention as Table 7). ⑥ cultural symbols; ③ space/spacetime consistency; ① causality.*
 
 The four grammars can be stated as a spectrum: *The Ode of Qianqiu* "opts out of attribute warranty" (shielding) → *Sanxingdui* "manages warranties at scale" (assetization + speed) → *Air Head* "selects warranties ex post" (mass-scale selection) → *Dream Mirror* "produces warranties head-on" (compositing + manufacture). Reading left to right along the spectrum, deeper human intervention brings the evidence chain closer to an "assembled object". This is the within-case form of the objectification proposition stated in the Introduction.
 
