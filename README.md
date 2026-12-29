@@ -34,4 +34,9 @@ If you reuse these materials, please cite the paper (IJDesign submission, 2026) 
 
 ---
 
-*Repository released 2026-12-29. Maintainer: Xiaoyu Shi (石笑雨), PhD candidate in Design, Yeungnam University.*
+## Release history 版本记录
+
+- **v1.1 (2026-12-29)** — Manuscript revision pass (three rounds, 26 reviewer-track items closed): strengthened §2.1 triangulation terminology (division of evidential labor), asymmetric evidence-weight declaration for H3 candidate patterns, Limitation 5 added for the RQ4 within-case scope, Data Availability Statement added with this repository's address, and all seven tables finalized in IJDesign three-line (booktabs) style. 稿件经三轮修订（26 条审稿台账全部关闭），7 张表全部按 IJDesign 三线表定稿。
+- **v1.0 (2026-12-29)** — Initial release: dual coding, DDU extraction chain, reliability tables, author sign-off. 初始发布。
+
+*Repository released 2026-12-29 (v1.0), manuscript revision v1.1 same day. Maintainer: Xiaoyu Shi (石笑雨), PhD candidate in Design, Yeungnam University.*
