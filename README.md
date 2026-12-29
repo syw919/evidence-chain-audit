@@ -4,7 +4,7 @@
 
 This repository releases the coding data, coding manuals, and adjudication records that support the paper's claims, as promised in its Limitations section ("coding data, manuals, and adjudication records are released with the paper"). 本仓库随论文公开全部编码数据、编码手册与仲裁记录，兑现论文 Limitation 1/2 的承诺。
 
-- **Paper**: *The Evidence Chain as a Design Object: Design Control over Generative-AI Video Credibility* (four cases: *The Ode of Qianqiu* 千秋诗颂, *Sanxingdui* 三星堆, *Air Head*, *Dream Mirror* 梦镜)
+- **Repository**: https://github.com/syw919/evidence-chain-audit ｜ **Paper**: *The Evidence Chain as a Design Object: Design Control over Generative-AI Video Credibility* (four cases: *The Ode of Qianqiu* 千秋诗颂, *Sanxingdui* 三星堆, *Air Head*, *Dream Mirror* 梦镜)
 - **Corpus**: 206 shots × 4 cases, dual-coded by two coders (EA/EB) working independently under a unified timestamp protocol (v1.0, "algorithmic pre-screening + manual review")
 - **License**: [CC BY-NC 4.0](LICENSE) (non-commercial use with attribution)
 
@@ -30,8 +30,8 @@ This repository releases the coding data, coding manuals, and adjudication recor
 
 ## Citation 引用
 
-If you reuse these materials, please cite the paper (IJDesign submission, 2026) and this repository. 若复用本仓库材料，请注明论文出处与本仓库地址。
+If you reuse these materials, please cite the paper (IJDesign submission, 2026) and this repository: `syw919/evidence-chain-audit` (released 2026-12-29, data release v1.0). 若复用本仓库材料，请注明论文出处与本仓库地址。
 
 ---
 
-*Repository prepared 2026-12-28. Maintainer: [author name], Yeungnam University, PhD candidate in Design.*
+*Repository released 2026-12-29. Maintainer: Xiaoyu Shi (石笑雨), PhD candidate in Design, Yeungnam University.*
